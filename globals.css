@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sand-100 text-charcoal-900 dark:bg-charcoal-900 dark:text-sand-100 font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  ::selection {
+    @apply bg-clay-300 text-charcoal-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-clay-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-clay-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-charcoal-900/15 bg-transparent px-5 py-2.5 text-sm font-semibold text-charcoal-900 transition hover:bg-charcoal-900/5 dark:border-sand-100/20 dark:text-sand-100 dark:hover:bg-sand-100/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay-500;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-charcoal-900/15 bg-white px-4 py-2.5 text-sm text-charcoal-900 placeholder:text-charcoal-900/40 focus:border-clay-500 focus:outline-none focus:ring-1 focus:ring-clay-500 dark:border-sand-100/15 dark:bg-charcoal-800 dark:text-sand-100;
+  }
+  .card {
+    @apply rounded-2xl border border-charcoal-900/10 bg-white dark:border-sand-100/10 dark:bg-charcoal-800;
+  }
+  .stamp-badge {
+    @apply inline-flex items-center gap-1 rounded-full bg-moss-500 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-white;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "DhulMarket — Land Marketplace",
+  "short_name": "DhulMarket",
+  "description": "Buy, sell, and rent land. Browse verified land listings near you.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDE3D3",
+  "theme_color": "#C1613A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
